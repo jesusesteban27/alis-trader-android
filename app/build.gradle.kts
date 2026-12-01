@@ -7,7 +7,7 @@ plugins {
 android {
     namespace = "com.alistrader.app"
     compileSdk = 35
-
+}
     defaultConfig {
         applicationId = "com.alistrader.app"
         minSdk = 26
